@@ -1,0 +1,5 @@
+# Colab already supplies a CUDA-enabled PyTorch. Do not replace it blindly.
+transformers>=4.51,<5
+sentence-transformers>=3.4,<6
+datasets>=3,<5
+accelerate>=1,<2

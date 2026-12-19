@@ -1,0 +1,28 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets and generated results
+dataset/*
+checkpoints/*
+results/*
+metamodel_runs/
+
+# Preserve directory placeholders
+!dataset/.gitkeep
+!checkpoints/.gitkeep
+!results/.gitkeep
+
+# Model weights and archives
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.zip
+
+# Credentials
+.env
+.env.*
+!.env.example
