@@ -15,6 +15,11 @@ metamodel_runs/
 !checkpoints/.gitkeep
 !results/.gitkeep
 
+# Include final validation predictions
+!results/Model_II/
+results/Model_II/*
+!results/Model_II/validation_data_predicted.csv
+
 # Model weights and archives
 *.pt
 *.pth
